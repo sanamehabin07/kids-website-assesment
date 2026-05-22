@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', Arial, sans-serif;
+  background: linear-gradient(to bottom right, #ffeaa7, #fab1a0);
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.card {
+  background: #ffffff;
+  width: 750px;
+  padding: 35px;
+  border-radius: 30px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  border: 5px solid #ff9ff3;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #ff6b6b;
+  font-size: 40px;
+}
+
+.question-block {
+  margin-bottom: 45px;
+  background: #fef9ff;
+  padding: 20px;
+  border-radius: 20px;
+  border: 3px dashed #74b9ff;
+}
+
+h3 {
+  color: #2d3436;
+  font-size: 24px;
+}
+
+.blank {
+  border-bottom: 4px dashed #6c5ce7;
+  padding: 5px 20px;
+  min-width: 90px;
+  display: inline-block;
+  text-align: center;
+  font-weight: bold;
+  color: #6c5ce7;
+  background: #f3f0ff;
+  border-radius: 10px;
+}
+
+.correct-blank {
+  color: white;
+  background: #2ecc71;
+  border-bottom: 4px solid #27ae60;
+}
+
+.wrong-blank {
+  color: white;
+  background: #ff7675;
+  border-bottom: 4px solid #d63031;
+}
+
+.options {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 15px;
+  background: #ffeaa7;
+  cursor: pointer;
+  font-size: 15px;
+  min-width: 110px;
+  justify-content: center;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.option-btn:hover {
+  transform: scale(1.05);
+  background: #fdcb6e;
+}
+
+.bullet {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #636e72;
+}
+
+.green {
+  background: #00b894;
+}
+
+.red {
+  background: #e74c3c;
+}
